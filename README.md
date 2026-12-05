@@ -1,2 +1,1 @@
-# academic-assignments
-Computer Science &amp; Cyber Security Related Assignments 
+this is all about what I've study at university of staffordshire 
